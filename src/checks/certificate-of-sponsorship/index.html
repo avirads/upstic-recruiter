@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Certificate of Sponsorship Prototype</title>
+    <link rel="stylesheet" href="../../jobs/src/public/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+.card-header { cursor: pointer; transition: background-color 0.2s; }
+.card-header:hover { background-color: rgba(255, 255, 255, 0.02); }
+        body {
+            background-color: var(--bg);
+            color: var(--text-main);
+            font-family: 'Inter', sans-serif;
+            padding: 40px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="panel active">
+        <!-- Card Container -->
+        <div class="card expanded-check-card" style="border-color: #238636;">
+            <!-- Header (Icon and Title) -->
+            <div class="card-header" style="padding-bottom: 0px; border-bottom: none;">
+                <div style="display: flex; align-items: center; gap: 12px;">
+                    <!-- Theme-colored icon badge -->
+                    <div class="check-icon-badge"
+                        style="background: #238636; width: 48px; height: 48px; border-radius: 12px; display: flex; align-items: center; justify-content: center; color: white;">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                            <polyline points="14 2 14 8 20 8"></polyline>
+                            <line x1="16" y1="13" x2="8" y2="13"></line>
+                            <line x1="16" y1="17" x2="8" y2="17"></line>
+                            <polyline points="10 9 9 9 8 9"></polyline>
+                        </svg>
+                    </div>
+                    <div>
+                        <h2 class="card-title" style="font-size: 1.2rem;; margin: 0;">Certificate of Sponsorship</h2>
+                        <p class="card-desc" style="margin: 0; margin-top: 4px;">Check CoS details and status</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Expanded Details Grid -->
+            <div class="check-details-grid" style="display: none; grid-template-columns: 2fr 1fr; gap: 20px; margin-top: 20px; border-top: 1px solid var(--border); padding-top: 20px;">
+
+                <!-- Left Column: Input Form -->
+                <div class="form-section">
+                    <div style="margin-bottom: 16px;">
+                        <label
+                            style="display: block; font-size: 0.85rem; margin-bottom: 8px; color: var(--text-main);">COS
+                            Number</label>
+                        <input type="text" class="search-input"
+                            style="width: 100%; box-sizing: border-box; background: var(--bg); border: 1px solid var(--border); color: var(--text-main); padding: 10px; border-radius: 6px;"
+                            placeholder="Enter COS Reference">
+                    </div>
+                    <div style="margin-bottom: 16px;">
+                        <label
+                            style="display: block; font-size: 0.85rem; margin-bottom: 8px; color: var(--text-main);">Candidate
+                            Email</label>
+                        <input type="text" class="search-input"
+                            style="width: 100%; box-sizing: border-box; background: var(--bg); border: 1px solid var(--border); color: var(--text-main); padding: 10px; border-radius: 6px;"
+                            placeholder="email@address.com">
+                    </div>
+
+                    <button class="btn btn-jobs"
+                        style="width: 100%; justify-content: center; margin-top: 20px; background: #238636; border-color: #238636;">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-right: 8px;">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                            <path d="M9 12l2 2 4-4"></path>
+                        </svg>
+                        Verify
+                    </button>
+                </div>
+
+                <!-- Right Column: Instructional Card -->
+                <div class="info-section card"
+                    style="background: rgba(35, 134, 54, 0.05); border-color: rgba(35, 134, 54, 0.2);">
+                    <h3
+                        style="color: #238636; margin-bottom: 12px; font-size: 1rem; display: flex; align-items: center; gap: 8px;">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                        </svg>
+                        CoS Verification
+                    </h3>
+                    <p class="card-desc" style="font-size: 0.85rem; margin-bottom: 16px;">Validates the status of a
+                        Certificate of Sponsorship.</p>
+                    <p class="card-desc" style="font-size: 0.85rem; margin-bottom: 8px; font-weight: 500;">How it works:
+                    </p>
+                    <ul
+                        style="padding-left: 20px; font-size: 0.8rem; color: var(--text-dim); margin-bottom: 16px; line-height: 1.5;">
+                        <li>Connects to Home Office SMS</li>
+                        <li>Verifies the Certificate of Sponsorship number against applicant</li>
+                        <li>Confirms sponsorship details and status</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Bottom Results Section -->
+            <div class="check-results-grid" style="display: none; grid-template-columns: 1fr 1fr; gap: 20px; margin-top: 20px;">
+                <div class="card result-pane" style="background: var(--bg); box-shadow: none;">
+                    <div style="display: flex; align-items: center; gap: 8px; margin-bottom: 12px;">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--accent)"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline>
+                        </svg>
+                        <h4 style="font-size: 0.9rem; margin: 0;">Live Status Result</h4>
+                    </div>
+                    <div class="empty-state"
+                        style="background: var(--surface); padding: 30px 20px; border-radius: 8px; text-align: center; color: var(--muted); border: 1px dashed var(--border);">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"
+                            style="margin-bottom: 12px; opacity: 0.5;">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                        </svg>
+                        <div style="font-weight: 500; margin-bottom: 4px;">No Verification Performed Yet</div>
+                        <div style="font-size: 0.8rem;">Click 'Verify' to check a certificate.</div>
+                    </div>
+                </div>
+                <div class="card compliance-pane" style="background: var(--bg); box-shadow: none;">
+                    <div style="display: flex; align-items: center; gap: 8px; margin-bottom: 12px;">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#238636" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M22 11.08V12a10 10 10 0 1-5.93-9.14"></path>
+                            <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                        </svg>
+                        <h4 style="font-size: 0.9rem; margin: 0;">Compliance Outcome</h4>
+                    </div>
+                    <div class="empty-state"
+                        style="background: var(--surface); padding: 30px 20px; border-radius: 8px; text-align: center; color: var(--muted); border: 1px dashed var(--border);">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"
+                            style="margin-bottom: 12px; opacity: 0.5;">
+                            <circle cx="12" cy="12" r="10"></circle>
+                            <path d="M8 12l2 2 4-4"></path>
+                        </svg>
+                        <div style="font-weight: 500; margin-bottom: 4px;">No verification performed yet</div>
+                        <div style="font-size: 0.8rem;">Click 'Verify' to check a certificate.</div>
+                    </div>
+                </div>
+            </div>
+
+            
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const cardHeader = document.querySelector('.card-header');
+            const detailsGrid = document.querySelector('.check-details-grid');
+            const resultsGrid = document.querySelector('.check-results-grid');
+            
+            if (cardHeader && detailsGrid) {
+                cardHeader.addEventListener('click', () => {
+                    const isCollapsed = detailsGrid.style.display === 'none';
+                    if (isCollapsed) {
+                        detailsGrid.style.display = 'grid';
+                        if (resultsGrid) resultsGrid.style.display = 'grid';
+                        cardHeader.style.paddingBottom = '16px';
+                        cardHeader.style.borderBottom = '1px solid var(--border)';
+                    } else {
+                        detailsGrid.style.display = 'none';
+                        if (resultsGrid) resultsGrid.style.display = 'none';
+                        cardHeader.style.paddingBottom = '0px';
+                        cardHeader.style.borderBottom = 'none';
+                    }
+                });
+            }
+        });
+    </script>
+</body>
+
+</html>

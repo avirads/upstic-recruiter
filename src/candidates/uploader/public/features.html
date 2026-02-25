@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Features - Recruiter System</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap"
+        rel="stylesheet">
+    <style>
+        :root {
+            --bg: #05070a;
+            --card: #0d1117;
+            --accent: #6366f1;
+            --text: #f8fafc;
+            --text-dim: #94a3b8;
+        }
+
+        body {
+            background: var(--bg);
+            color: var(--text);
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            padding: 4rem 2rem;
+            max-width: 900px;
+            margin: 0 auto;
+            line-height: 1.6;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 4rem;
+        }
+
+        h1 {
+            font-size: 3rem;
+            font-weight: 800;
+            margin-bottom: 0.5rem;
+        }
+
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+        }
+
+        .feature-item {
+            background: var(--card);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            padding: 2rem;
+            border-radius: 24px;
+            transition: 0.3s;
+        }
+
+        .feature-item:hover {
+            transform: translateY(-5px);
+            border-color: var(--accent);
+        }
+
+        .feature-icon {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+        }
+
+        h3 {
+            margin: 0 0 1rem 0;
+            color: var(--accent);
+            font-size: 1.25rem;
+        }
+
+        p {
+            color: var(--text-dim);
+            margin: 0;
+            font-size: 0.95rem;
+        }
+
+        .back-link {
+            display: inline-block;
+            margin-top: 3rem;
+            color: var(--text-dim);
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .back-link:hover {
+            color: var(--text);
+        }
+    </style>
+</head>
+
+<body>
+    <div class="header">
+        <h1>Platform Capabilities</h1>
+        <p style="color: var(--text-dim)">Advanced document processing and analysis suite</p>
+    </div>
+
+    <div class="feature-grid">
+        <div class="feature-item">
+            <div class="feature-icon">📁</div>
+            <h3>Smart Upload Manager</h3>
+            <p>High-performance multi-file uploads with dynamic template restrictions for CV documents.
+            </p>
+        </div>
+        <div class="feature-item">
+            <div class="feature-icon">⚡</div>
+            <h3>Real-Time Extraction</h3>
+            <p>Instant text recovery using LibreOffice and pdfminer.six with live SSE status streaming and pulsate
+                animations.</p>
+        </div>
+
+        <div class="feature-item">
+            <div class="feature-icon">🤖</div>
+            <h3>LLM Formatting</h3>
+            <p>Automated structuring of extracted text into high-fidelity YAML data using local Llama 3.1 models.</p>
+        </div>
+        <div class="feature-item">
+            <div class="feature-icon">🌐</div>
+            <h3>Network Access</h3>
+            <p>LAN-enabled infrastructure allows secure access to the processing dashboard from any device on your local
+                network.</p>
+        </div>
+        <div class="feature-item">
+            <div class="feature-icon">👁️</div>
+            <h3>Live Observation</h3>
+            <p>Dual-redundancy status tracking using direct folder-level file system events for 100% accuracy.</p>
+        </div>
+        <div class="feature-item">
+            <div class="feature-icon">🖥️</div>
+            <h3>Data Dashboard</h3>
+            <p>Managed activity table featuring pagination, dynamic sorting, and comprehensive file management actions.
+            </p>
+        </div>
+    </div>
+
+    <a href="/" class="back-link">← Back to Dashboard</a>
+</body>
+
+</html>

@@ -1,0 +1,9 @@
+.env
+data/uploads/
+data/extracted/
+data/formatted/
+data/failed_elastic_requests/
+data/performance_metrics.json
+static/
+hackathon/
+node_modules/

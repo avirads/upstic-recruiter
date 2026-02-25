@@ -1,0 +1,62 @@
+  personal_details:
+    first_name: ""
+    last_name: ""
+    date_of_birth: ""          # Format: DD/MM/YYYY
+
+  contact_and_location:
+    email: ""
+    phone_number_1: ""         # Mobile number preferred
+    phone_number_2: ""         # Landline or secondary mobile
+    address:
+      # Flexible lines – most UK forms / APIs use 1–3 lines + town + postcode
+      address_line_1: ""       # Usually: building number + street, or flat + building name + street
+                               # e.g. "Flat 4A" or "27" or "Rose Cottage"
+      address_line_2: ""       # Continuation / dependent locality / suburb
+                               # e.g. "High Street" or "Westminster Village"
+      address_line_3: ""       # Optional extra line (rarely used)
+      post_town: ""            # Official Royal Mail post town – REQUIRED for delivery
+                               # e.g. "LONDON", "MANCHESTER", "BRISTOL"
+      county: ""               # Optional – usually omitted if postcode is correct
+                               # e.g. "Greater London", "West Yorkshire"
+      postcode: ""             # REQUIRED – format like "SW1A 1AA" (with space)
+
+  employment_history:          # Last 3 jobs only – most recent first
+    - job_title: ""
+      employer: ""
+      start_date: ""           # Format: MM/YYYY
+      end_date: ""             # Format: MM/YYYY or "Present"
+      responsibilities: ""     # Keep as string; or change to list if you prefer bullet points
+
+    - job_title: ""
+      employer: ""
+      start_date: ""
+      end_date: ""
+      responsibilities: ""
+
+    - job_title: ""
+      employer: ""
+      start_date: ""
+      end_date: ""
+      responsibilities: ""
+
+  education_history:           # Last 3 qualifications only – most recent first
+    - qualification: ""
+      institution: ""
+      year: ""                 # e.g. "2022" or "2020–2022"
+      grade: ""                # e.g. "First Class", "Merit", "A*AA"
+
+    - qualification: ""
+      institution: ""
+      year: ""
+      grade: ""
+
+    - qualification: ""
+      institution: ""
+      year: ""
+      grade: ""
+
+  notes:
+    section_1: ""              # Extremely generic container — rename as needed
+    section_2: ""              # e.g. "skills", "references", "additional_info"
+    section_3: ""              # Add / rename / duplicate sections freely
+
